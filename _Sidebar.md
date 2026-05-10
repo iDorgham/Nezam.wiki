@@ -3,12 +3,12 @@
 
 - **Product & delivery**
   - [Architecture](Architecture)
-  - [SDD Pipeline](SDD-Pipeline.md)
-  - [Design System](Design-System.md)
-  - [Deployment](Deployment.md)
+  - [SDD Pipeline](SDD-Pipeline)
+  - [Design System](Design-System)
+  - [Deployment](Deployment)
 
 - **Operations**
-  - [Agent Map](Agent-Map.md)
-  - [Commands](Commands.md)
-  - [Memory System](Memory-System.md)
-  - [Contributing](Contributing.md)
+  - [Agent Map](Agent-Map)
+  - [Commands](Commands)
+  - [Memory System](Memory-System)
+  - [Contributing](Contributing)
