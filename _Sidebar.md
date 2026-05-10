@@ -2,7 +2,7 @@
   - [Home](Home.md)
 
 - **Product & delivery**
-  - [Architecture](Architecture.md)
+  - [Architecture](Architecture)
   - [SDD Pipeline](SDD-Pipeline.md)
   - [Design System](Design-System.md)
   - [Deployment](Deployment.md)
